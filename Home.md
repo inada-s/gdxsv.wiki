@@ -13,7 +13,7 @@ We will need another solution to play the game.
 
 Features:
 ### GdxBP CustomBreakPoint
-- Set pair of r59000 address and C++ function on pcsx2 source.
+- Set some pairs of r59000 address and C++ function on pcsx2 source.
 - These breakpoints are set after the game startup.
 - When the pc reaches a specific address, execution is stopped.
 - Call stack (with label) are printed on emuLog.txt
