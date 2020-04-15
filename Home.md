@@ -27,7 +27,7 @@ Recommended developer environments.
 1. edit `build_run.sh` to fix server address. (optional. dont edit port number.)
 1. run `build_run.sh`
 
-## flycast build
+## flycast customized for gdxsv development
 Update submodule or clone flycast gdxsv-dev branch.
 
 1. `git submodule init`
