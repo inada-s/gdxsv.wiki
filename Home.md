@@ -4,6 +4,37 @@ Feel free to use it for personal surveys, summarizing survey results, etc.
 
 Issues can be used for specific work or investigations that require cooperation.
 
+
+
+### Development
+
+Recommended developer environments.
+#### Windows
+- Visual Studio Community 2019 (for pcsx2)
+- Visual Studio Code
+- [MinGW x86_64-7.2.0-posix-seh-rt_v5-rev1](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/7.2.0/threads-posix/seh/) (for flycast)
+- Go 1.9 for windows
+- Git bash
+- make on Git bash https://sourceforge.net/projects/ezwinports/files/make-4.3-without-guile-w32-bin.zip/download
+- tdm64-gcc-9.2.0.exe https://jmeubank.github.io/tdm-gcc/
+
+
+## Build & Run gdxsv
+1. `git clone` this repository
+1. `go get -u -a golang.org/x/tools/cmd/stringer`
+1. run `make` then bin/gdxsv is generated. (cgo required)
+1. run `./bin/gdxsv initdb` then `gdxsv.db` is generated.
+1. edit `build_run.sh` to fix server address. (optional. dont edit port number.)
+1. run `build_run.sh`
+
+## flycast build
+1. `git submodule init`
+1. `git submodule update`
+
+1. move mingw to fit the following places: `C:\mingw-w64\x86_64-7.2.0-posix-seh-rt_v5-rev1\mingw64\bin\`
+
+[build.bat](https://github.com/inada-s/flycast/blob/gdxsv-dev/build.bat) is good for local build. this is based on  appveyor.yml
+
 ## PCSX2 customized for gdxsv development
 This is not for playing games, but for developing gdxsv.
 We will need another solution to play the game.
@@ -28,3 +59,4 @@ Note that you may unintentionally resume when using regular breakpoints.
 Using CustomBreakPoint, Skip modem recognition and PPP connection, and use winsock to communicate when functions related to Tcp sockets are called.
 
 The implementation is quite unreasonable.
+
