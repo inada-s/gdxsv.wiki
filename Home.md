@@ -77,5 +77,11 @@ The implementation is quite unreasonable.
 
 Run pcsx2 customized version. `1187BBDF.pnach` will be load after game iso launched.
 
-「通信対戦」>「モデムの認識」> 「登録情報変更」> 「次のページ」>「登録」...
+1. Select 「通信対戦」 menu
+1. Input PILOT NAME
+1. Select 「モデムの認識」menu (A patch enable you to move network menu)
+1. Select 「登録情報変更」
+1. 「次のページ」 > 「進む」
+1. Input HN and hit 「登録」
+
 
