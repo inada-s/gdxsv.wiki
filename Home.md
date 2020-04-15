@@ -75,7 +75,7 @@ The implementation is quite unreasonable.
 
 ## Connect to local server (PS2 version)
 
-Run pcsx2 customized version. `1187BBDF.pnach` will be load after game iso launched.
+Run pcsx2 customized version. The patch `1187BBDF.pnach` will be automatically loaded after game iso launched.
 
 1. Select 「通信対戦」 menu
 1. Input PILOT NAME
