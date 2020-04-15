@@ -2,7 +2,7 @@ The PS2 version of this game has a lot of debug symbols, which is very useful fo
 
 Analysis is needed to avoid modem code or eliminate in-game lag.
 
-## Getting started.
+## Getting started
 - Extract `SLPM_650.76` and `MODULE` directory from the game disc.
 - Download ps2dis.exe (please google)
 
