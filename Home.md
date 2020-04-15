@@ -28,10 +28,10 @@ Recommended developer environments.
 1. run `build_run.sh`
 
 ## flycast build
+Update submodule or clone flycast gdxsv-dev branch.
+
 1. `git submodule init`
 1. `git submodule update`
-
-1. move mingw to fit the following places: `C:\mingw-w64\x86_64-7.2.0-posix-seh-rt_v5-rev1\mingw64\bin\`
 
 [build.bat](https://github.com/inada-s/flycast/blob/gdxsv-dev/build.bat) is good for local build. this is based on  appveyor.yml
 
