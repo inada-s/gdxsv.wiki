@@ -1,5 +1,3 @@
-# PS2 version analysis
-
 The PS2 version of this game has a lot of debug symbols, which is very useful for development.
 
 Analysis is needed to avoid modem code or eliminate in-game lag.
