@@ -35,6 +35,19 @@ Update submodule or clone flycast gdxsv-dev branch.
 
 [build.bat](https://github.com/inada-s/flycast/blob/gdxsv-dev/build.bat) is good for local build. this is based on  appveyor.yml
 
+## Connect to local server (DC version)
+
+Currently, patchs are required for the game image to rewrite the server address.
+Edit `dcpatch/patch.go` to your local address, and run it to rewrite track03.bin.
+
+Start Flycast and it should connect to your local server.
+1. Select 「通信対戦」 menu
+1. Input PILOT NAME and go on to next menu.
+1. Select 「登録情報変更」
+1. Fill with dummy user info and hit 「次のページ」 > 「進む」
+1. Input HN and hit 「登録」
+
+
 ## PCSX2 customized for gdxsv development
 This is not for playing games, but for developing gdxsv.
 We will need another solution to play the game.
@@ -59,4 +72,10 @@ Note that you may unintentionally resume when using regular breakpoints.
 Using CustomBreakPoint, Skip modem recognition and PPP connection, and use winsock to communicate when functions related to Tcp sockets are called.
 
 The implementation is quite unreasonable.
+
+## Connect to local server (PS2 version)
+
+Run pcsx2 customized version. `1187BBDF.pnach` will be load after game iso launched.
+
+「通信対戦」>「モデムの認識」> 「登録情報変更」> 「次のページ」>「登録」...
 
