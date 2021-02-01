@@ -4,8 +4,6 @@ Feel free to use it for personal surveys, summarizing survey results, etc.
 
 Issues can be used for specific work or investigations that require cooperation.
 
-cloudskew
-https://app.cloudskew.com/editor/69d47384-c31f-436f-b2e5-781fb0ba56f4
 
 ### Development
 
