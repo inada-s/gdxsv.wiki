@@ -13,8 +13,9 @@ Run ps2dis.exe and open `SLPM_650.76`.
 ### fix gp address
 When ps2dis does not recognize the value of gp correctly, insert following ops near the function you want to analyze.
 ```
-lui a0, $0058
-addiu gp, a0, $6370
+00100048 addiu gp, a0, $6370
+0010005c nop
+003a5434 nop
 ```
 
 ### pcsx2 memory dump with debugging symbol
