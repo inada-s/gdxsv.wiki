@@ -9,6 +9,6 @@ Data exchanged between mcs server and game client.
 | PongMsg | 063p01xxyy00 | 063001000200 | --- |
 | StartMsg | 044p0000 | 04410000 | Ping check done. Reset seq no. |
 | KeyMsg | ??2p... | 122000009531000000000000953100000100 | --- |
-| LoadStartMsg | 045p0000 | 04510000 | BRIEFING Scene |
-| LoadEndMsg | 045p0100 | 04510100 | --- |
+| LoadStartMsg | 045p0000 | 04510000 | Briefing Start |
+| LoadEndMsg | 045p0100 | 04510100 | Briefing Skip |
 | Lag_control_test | 049p0000 | | --- |
