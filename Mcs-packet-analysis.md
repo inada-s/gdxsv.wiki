@@ -1,3 +1,6 @@
+# Mcs packet
+
+Data exchanged between mcs server and game client.
 
 | Name | Packet Like | Sample | Detail |
 | --- | --- | --- | --- |
