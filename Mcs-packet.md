@@ -3,7 +3,7 @@ Data exchanged between mcs server and game client.
 | Name | Packet Like | Sample | Detail |
 | --- | --- | --- | --- |
 | ConnectionIdMsg | 82021031.... |  | First message |
-| StartMsg | 044p0000 | 04410000 | --- |
+| StartMsg | 044p0000 | 04410000 | Ping check done. Reset seq no. |
 | IntroMsg| 041p0000 | 04110000  | --- |
 | IntroMsgReturn| 041p0100 | 04110100 | After ConnectionIdMsg msg |
 | KeyMsg | ??2p... | 122000009531000000000000953100000100 | --- |
