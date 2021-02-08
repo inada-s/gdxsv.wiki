@@ -9,6 +9,6 @@ Data exchanged between mcs server and game client.
 | KeyMsg | ??2p... | 122000009531000000000000953100000100 | --- |
 | PingMsg | ?43p00xx... | 1430000004120100041201000036363839313232 | --- |
 | PongMsg | 063p01xxyy00 | 063001000200 | --- |
-| LoadStartMsg | 045p0000 | 04510000 | --- |
+| LoadStartMsg | 045p0000 | 04510000 | BRIEFING Scene |
 | LoadEndMsg | 045p0100 | 04510100 | --- |
 | Lag_control_test | 049p0000 | | --- |
