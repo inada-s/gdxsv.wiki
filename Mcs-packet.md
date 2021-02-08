@@ -15,7 +15,7 @@ Data exchanged between mcs server and game client.
 
 ## KeyMsg
 Sample:1220702264bd3f004e0b702245a900004f0b
-| Head | KeyCode1 | Unk1-1 | Unk1-2 | Frame1 | KeyCode2 | Unk2-1 | Unk2-2 | Frame2 |
-| ---  | ---      | ---  | ---      | ---     | ---     | ---    | ---    | ---    |
-| 1220 | 7022     | 64bd | 3f00     | 4e0b   | 7022     | 45a9   | 0000   | 4f0b   |
+| Head | KeyCode1 | Unk1-1 | Unk1-2 | Seq1  | KeyCode2 | Unk2-1 | Unk2-2 | Seq2 |
+| ---  | ---      | ---  | ---      | ---   | ---      | ---    | ---    | ---  |
+| 1220 | 7022     | 64bd | 3f00     | 4e0b  | 7022     | 45a9   | 0000   | 4f0b |
 
