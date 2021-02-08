@@ -12,3 +12,10 @@ Data exchanged between mcs server and game client.
 | LoadStartMsg | 045p0000 | 04510000 | Briefing Start |
 | LoadEndMsg | 045p0100 | 04510100 | Briefing Skip |
 | Lag_control_test | 049p0000 | | --- |
+
+## KeyMsg
+Sample:1220702264bd3f004e0b702245a900004f0b
+| Head | KeyCode1 | Unk1 | Frame1   | KeyCode2 | Unk2 | Frame2 |
+| ---  | ---      | ---  | ---      | ---      | ---  | -- |
+| 1220 | 7022     | 64bd | 3f004e0b | 7022     | 45a9 | 00004f0b |
+
