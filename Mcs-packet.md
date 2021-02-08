@@ -11,6 +11,7 @@ Data exchanged between mcs server and game client.
 | KeyMsg | ??2p... | 122000009531000000000000953100000100 | --- |
 | LoadStartMsg | 045p0000 | 04510000 | Briefing Start |
 | LoadEndMsg | 045p0100 | 04510100 | Briefing Skip |
+| ForceMsg | 047pxxxx | | team select? |
 | Lag_control_test | 049p0000 | | --- |
 
 ## KeyMsg
