@@ -50,7 +50,7 @@ Then memory state is loaded with debugging symbol :)
 - `03e4`: JumpPower2 Vertical Jump Power
 - `03e8`: JumpPower3 Gravity, x0.4 on space
 - `0354-0356`: LandAngle ?
-- `0358-036a`: JumpAngle ? Neutral+ 8Dir
+- `0358-0368`: JumpAngle ? Neutral+ 8Dir
 - `040c`: PlAirFallSpeed Horizontal Speed while No boot with Lever in air
 - `0418`: PlAirDashPara1 Dash Speed
 - `0410`: PlAirDashPara2 Air resistance(?)
