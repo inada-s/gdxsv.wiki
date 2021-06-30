@@ -46,7 +46,7 @@ Then memory state is loaded with debugging symbol :)
 - `20C2`: MS Index
 - `0424`: JumpMaxSpeed1 Horizontal
 - `0428`: JumpMaxSpeed2 Vertical
-- `03e0`: JumpPower1 Take off
+- `03e0`: JumpPower1 Vertical Jump Power Take off time
 - `03e4`: JumpPower2 Vertical Jump Power
 - `03e8`: JumpPower3 Gravity, x0.4 on space
 - `0354-0356`: LandAngle ?
