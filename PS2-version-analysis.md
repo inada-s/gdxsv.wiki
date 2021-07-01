@@ -10,6 +10,11 @@ Run ps2dis.exe and open `SLPM_650.76`.
 - Hit Ctrl+G to list and jump to debugging labels.
 
 ## Tips
+### There are two version
+I'm on newer game version
+- oldone: 2001/11/11 21:07
+- newone: 2001/12/26 11:23 (I'm using)
+
 ### fix gp address
 When ps2dis does not recognize the value of gp correctly, insert following ops near the function you want to analyze.
 ```
