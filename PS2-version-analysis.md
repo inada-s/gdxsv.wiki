@@ -48,7 +48,7 @@ Then memory state is loaded with debugging symbol :)
 4p: 0086C920
 
 ## Structures
-- `20C2`: MS Index
+- `20C2`: ~MS Index~
 - `0424`: JumpMaxSpeed1 Horizontal
 - `0428`: JumpMaxSpeed2 Vertical
 - `03e0`: JumpPower1 Vertical Jump Power Take off time
