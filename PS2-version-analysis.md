@@ -108,5 +108,6 @@ Then memory state is loaded with debugging symbol :)
   - BoostData5 Dash boost use /fr
   - BoostData6 Step boost use /fr
   - BoostData7 Special boost use /fr (ZGock)
+  - BoostData8
 - 004e23d0: PlSlowRate
 - 0053e970: SpStepData
