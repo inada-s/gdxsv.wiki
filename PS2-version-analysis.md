@@ -99,7 +99,7 @@ Then memory state is loaded with debugging symbol :)
 - 0053ed00: SpMaxRollSpeed 2byte
 - 0053ed50: SpRollSpeedZ 1byte
 - 003fac30: SpBoostData1 Unused? similar to SpBoostData
-- 0053e770: SpBoostData 2byte*8
+- 0053e770: SpBoostData 2byte*8(9?)
   - BoostData0 max boost
   - BoostData1 recover/fr
   - BoostData2 unknown
