@@ -15,7 +15,7 @@ Data exchanged between mcs server and game client.
 | Lag_control_test | 049p0000 | | --- |
 
 ## KeyMsg
-- Sample: 1fr packed KeyMsg `0a20702264bd3f004e0b`
+- Sample: 1fr KeyMsg `0a20702264bd3f004e0b`
 
 | Size | Type | Player | KeyCode1 | Krnd-1 | SwCrnt-1 | Seq1  |
 | ---  | ---  | ---    | ---      | ---  | ---      | ---   |
