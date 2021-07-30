@@ -15,10 +15,19 @@ Data exchanged between mcs server and game client.
 | Lag_control_test | 049p0000 | | --- |
 
 ## KeyMsg
-Sample:1220702264bd3f004e0b702245a900004f0b
-| Head | KeyCode1 | Unk1-1 | Unk1-2 | Seq1  | KeyCode2 | Unk2-1 | Unk2-2 | Seq2 |
-| ---  | ---      | ---  | ---      | ---   | ---      | ---    | ---    | ---  |
-| 1220 | 7022     | 64bd | 3f00     | 4e0b  | 7022     | 45a9   | 0000   | 4f0b |
+- Sample: 1fr packed KeyMsg `0a20702264bd3f004e0b`
+
+| Size | Type(KeyMsg) | PlayerIndex | KeyCode1 | Krnd-1 | SwCrnt-1 | Seq1  |
+| ---  | ---          | ---         | ---      | ---  | ---      | ---   |
+| 0a   | 2            | 0           | 7022     | 64bd | 3f00     | 4e0b  |
+
+- Sample: 2fr packed KeyMsg `1220702264bd3f004e0b702245a900004f0b`
+
+| Size | Type(KeyMsg) | PlayerIndex | KeyCode1 | Krnd-1 | SwCrnt-1 | Seq1  | KeyCode2 | Krnd-1 | SwCrnt-2 | Seq2 |
+| ---  | ---          | ---         | ---      | ---  | ---      | ---   | ---      | ---    | ---    | ---  |
+| 12   | 2            | 0           | 7022     | 64bd | 3f00     | 4e0b  | 7022     | 45a9   | 0000   | 4f0b |
+
+Seq means PushKeyMsg count and it is stored at `00aa9610` near InetSys.
 
 ### Keycode
 ```
