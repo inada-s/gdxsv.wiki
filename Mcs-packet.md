@@ -27,7 +27,7 @@ Data exchanged between mcs server and game client.
 | ---  | ---          | ---         | ---      | ---  | ---      | ---   | ---      | ---    | ---    | ---  |
 | 12   | 2            | 0           | 7022     | 64bd | 3f00     | 4e0b  | 7022     | 45a9   | 0000   | 4f0b |
 
-Seq means PushKeyMsg count and it is stored at `00aa9610` near InetSys.
+Seq means succeeded PushKeyMsg count and it is stored at `00aa9610` near InetSys.
 
 ### Keycode
 ```
