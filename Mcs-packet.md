@@ -17,15 +17,15 @@ Data exchanged between mcs server and game client.
 ## KeyMsg
 - Sample: 1fr packed KeyMsg `0a20702264bd3f004e0b`
 
-| Size | Type(KeyMsg) | PlayerIndex | KeyCode1 | Krnd-1 | SwCrnt-1 | Seq1  |
-| ---  | ---          | ---         | ---      | ---  | ---      | ---   |
-| 0a   | 2            | 0           | 7022     | 64bd | 3f00     | 4e0b  |
+| Size | Type | Player | KeyCode1 | Krnd-1 | SwCrnt-1 | Seq1  |
+| ---  | ---  | ---    | ---      | ---  | ---      | ---   |
+| 0a   | 2    | 0      | 7022     | 64bd | 3f00     | 4e0b  |
 
 - Sample: 2fr packed KeyMsg `1220702264bd3f004e0b702245a900004f0b`
 
-| Size | Type(KeyMsg) | PlayerIndex | KeyCode1 | Krnd-1 | SwCrnt-1 | Seq1  | KeyCode2 | Krnd-1 | SwCrnt-2 | Seq2 |
-| ---  | ---          | ---         | ---      | ---  | ---      | ---   | ---      | ---    | ---    | ---  |
-| 12   | 2            | 0           | 7022     | 64bd | 3f00     | 4e0b  | 7022     | 45a9   | 0000   | 4f0b |
+| Size | Type | Player | KeyCode1 | Krnd-1 | SwCrnt-1 | Seq1  | KeyCode2 | Krnd-1 | SwCrnt-2 | Seq2 |
+| ---  | ---  | ---    | ---      | ---  | ---      | ---   | ---      | ---    | ---    | ---  |
+| 12   | 2    | 0      | 7022     | 64bd | 3f00     | 4e0b  | 7022     | 45a9   | 0000   | 4f0b |
 
 Seq means succeeded PushKeyMsg count and it is stored at `00aa9610` near InetSys.
 
