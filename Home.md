@@ -11,11 +11,11 @@ Recommended developer environments.
 #### Windows
 - Visual Studio Community 2019 (for pcsx2)
 - Visual Studio Code
-- [MinGW x86_64-7.2.0-posix-seh-rt_v5-rev1](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/7.2.0/threads-posix/seh/) (for flycast)
-- Go 1.9 for windows
+- [x86_64-8.1.0-posix-seh-rt_v6-rev0](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/8.1.0/threads-posix/seh/) (for flycast)
+- Go 1.17 for windows
 - Git bash
 - make on Git bash https://sourceforge.net/projects/ezwinports/files/make-4.3-without-guile-w32-bin.zip/download
-- tdm64-gcc-9.2.0.exe https://jmeubank.github.io/tdm-gcc/
+- tdm64-gcc-10.3.0-2.exe https://jmeubank.github.io/tdm-gcc/
 
 
 ## Build & Run gdxsv
