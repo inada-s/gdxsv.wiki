@@ -13,9 +13,14 @@ Recommended developer environments.
 - Visual Studio Code
 - go1.20.1 for windows
 - Git bash
-- make on Git bash https://sourceforge.net/projects/ezwinports/files/make-4.3-without-guile-w32-bin.zip/download
+- make
 - tdm64-gcc-10.3.0-2.exe https://jmeubank.github.io/tdm-gcc/
 
+##### Installing make for git bash
+- Go to [ezwinports](https://sourceforge.net/projects/ezwinports/files/).
+- Download make-x.x.x-without-guile-w32-bin.zip (get the version without guile).
+- Extract zip.
+- Copy the contents to your Git\mingw64\ merging the folders, but do NOT overwrite/replace any existing files.
 
 ## Build & Run gdxsv
 1. `git clone` this repository
