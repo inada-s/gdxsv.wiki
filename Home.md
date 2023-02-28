@@ -9,13 +9,17 @@ Issues can be used for specific work or investigations that require cooperation.
 
 Recommended developer environments.
 #### Windows
-- Visual Studio Community 2022 (to build emulator)
+##### gdxsv
 - Visual Studio Code
 - go1.20.1 for windows
-- python3 for windows
 - Git bash
 - make
 - tdm64-gcc-10.3.0-2.exe https://jmeubank.github.io/tdm-gcc/
+
+##### flycast
+- Visual Studio Community 2022
+- DirectX SDK [Download](https://www.microsoft.com/en-us/download/details.aspx?id=6812), [avoid S1023 error](https://learn.microsoft.com/ja-jp/troubleshoot/windows/win32/s1023-error-when-you-install-directx-sdk)
+- python3 for windows
 
 ##### Installing make for git bash
 - Go to [ezwinports](https://sourceforge.net/projects/ezwinports/files/).
