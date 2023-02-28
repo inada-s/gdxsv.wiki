@@ -9,10 +9,9 @@ Issues can be used for specific work or investigations that require cooperation.
 
 Recommended developer environments.
 #### Windows
-- Visual Studio Community 2019 (for pcsx2)
+- Visual Studio Community 2022 (to build emulator)
 - Visual Studio Code
-- [x86_64-8.1.0-posix-seh-rt_v6-rev0](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/8.1.0/threads-posix/seh/) (for flycast)
-- Go 1.17 for windows
+- go1.20.1 for windows
 - Git bash
 - make on Git bash https://sourceforge.net/projects/ezwinports/files/make-4.3-without-guile-w32-bin.zip/download
 - tdm64-gcc-10.3.0-2.exe https://jmeubank.github.io/tdm-gcc/
