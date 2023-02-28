@@ -12,6 +12,7 @@ Recommended developer environments.
 - Visual Studio Community 2022 (to build emulator)
 - Visual Studio Code
 - go1.20.1 for windows
+- python3 for windows
 - Git bash
 - make
 - tdm64-gcc-10.3.0-2.exe https://jmeubank.github.io/tdm-gcc/
@@ -34,9 +35,9 @@ Recommended developer environments.
 Update submodule or clone flycast gdxsv-dev branch.
 
 1. `git submodule init`
-1. `git submodule update`
+1. `git submodule update -r`
 
-[build.bat](https://github.com/inada-s/flycast/blob/gdxsv-dev/build.bat) is good for local build. this is based on  appveyor.yml
+- Run Visual Studio 2022 and open flycast directory as a CMake project.
 
 ## Connect to local server (DC version)
 
