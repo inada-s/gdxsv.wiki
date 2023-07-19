@@ -13,7 +13,7 @@ Run ps2dis.exe and open `SLPM_650.76`.
 ### There are two version
 I'm on newer game version
 - oldone: 2001/11/11 21:07
-- newone: 2001/12/26 11:23 (I'm using)
+- newone: 2001/12/26 11:23 (BestHits version)
 
 ### fix gp address
 When ps2dis does not recognize the value of gp correctly, insert following ops near the function you want to analyze.
@@ -42,7 +42,14 @@ Then memory state is loaded with debugging symbol :)
 002C2B40 pl_paramset1
 
 ## Base Address
-1p: 00866620
+### Old
+1p: 008665A0
+2p: 008686A0
+3p: 0086A7A0
+4p: 0086C8A0
+
+### BestHits
+1p: 00866620 
 2p: 00868720
 3p: 0086A820
 4p: 0086C920
