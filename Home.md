@@ -14,7 +14,7 @@ Recommended developer environments.
 - go1.20.1 for windows
 - Git bash
 - make
-- tdm64-gcc-10.3.0-2.exe https://jmeubank.github.io/tdm-gcc/
+- MSYS2 mingw for CGO
 
 ##### flycast
 - Visual Studio Community 2022
@@ -26,6 +26,13 @@ Recommended developer environments.
 - Download make-x.x.x-without-guile-w32-bin.zip (get the version without guile).
 - Extract zip.
 - Copy the contents to your Git\mingw64\ merging the folders, but do NOT overwrite/replace any existing files.
+
+##### Installing MinGW and gcc
+- Download MSYS2 from https://www.msys2.org/
+- Run MSYS2 MINGW and run following commands
+ - `pacman -Syu`
+ - `pacman -S mingw-w64-x86_64-gcc`
+- Add `C:\msys64\mingw64\bin` to PATH
 
 ## Build & Run gdxsv
 1. `git clone` this repository
