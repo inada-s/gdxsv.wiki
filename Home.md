@@ -13,25 +13,18 @@ Recommended developer environments.
 - Visual Studio Code
 - go1.24 for windows
 - Git bash
-- make
-- MSYS2 mingw for CGO
+- MSYS2 MinGW gcc for CGO
 
 ##### flycast
-- Visual Studio Community 2022
+- MSYS2 MinGW
 - DirectX SDK [Download](https://www.microsoft.com/en-us/download/details.aspx?id=6812), [avoid S1023 error](https://learn.microsoft.com/ja-jp/troubleshoot/windows/win32/s1023-error-when-you-install-directx-sdk)
 - python3 for windows
 
-##### Installing make for git bash
-- Go to [ezwinports](https://sourceforge.net/projects/ezwinports/files/).
-- Download make-x.x.x-without-guile-w32-bin.zip (get the version without guile).
-- Extract zip.
-- Copy the contents to your Git\mingw64\ merging the folders, but do NOT overwrite/replace any existing files.
-
-##### Installing MinGW and gcc
+##### Installing MinGW
 - Download MSYS2 from https://www.msys2.org/
 - Run MSYS2 MINGW and run following commands
  - `pacman -Syu`
- - `pacman -S mingw-w64-x86_64-gcc`
+ - `pacman -S make mingw-w64-x86_64-gcc mingw-w64-x86_64-ccache mingw-w64-x86_64-cmake mingw-w64-x86_64-lua mingw-w64-x86_64-ninja mingw-w64-x86_64-SDL2 mingw-w64-x86_64-toolchain mingw-w64-x86_64-libcdio`
 - Add `C:\msys64\mingw64\bin` to PATH
 
 ## Build & Run gdxsv
