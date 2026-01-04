@@ -11,7 +11,7 @@ Recommended developer environments.
 #### Windows
 ##### gdxsv
 - Visual Studio Code
-- go1.20.1 for windows
+- go1.24 for windows
 - Git bash
 - make
 - MSYS2 mingw for CGO
