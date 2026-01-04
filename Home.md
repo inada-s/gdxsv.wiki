@@ -29,7 +29,7 @@ Recommended developer environments.
 
 ## Build & Run gdxsv
 1. `git clone` this repository
-1. `go get -u -a golang.org/x/tools/cmd/stringer`
+1. `make install-tools` to get code-gen tools.
 1. run `make` then bin/gdxsv is generated. (cgo required)
 1. run `./bin/gdxsv initdb` then `gdxsv.db` is generated.
 1. edit `build_run.sh` to fix server address. (optional. dont edit port number.)
