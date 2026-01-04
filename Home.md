@@ -43,6 +43,36 @@ Update submodule or clone flycast gdxsv-dev branch.
 
 - Run Visual Studio 2022 and open flycast directory as a CMake project.
 
+## Debugging JIT Emulators in CLion
+
+  ### Problem
+  When debugging Flycast (a dynamic recompilation emulator) in CLion, excessive SIGSEGV signals from JIT code generation cause severe performance degradation.
+
+  ### Solution
+  Configure GDB to ignore specific signals with a two-step setup:
+
+  #### 1. Home Directory Configuration
+  Create `~/.gdbinit`:
+  ```gdb
+  set auto-load local-gdbinit on
+  add-auto-load-safe-path /
+
+  2. Project Directory Configuration
+
+  Create .gdbinit in project root:
+  handle SIGSEGV nostop noprint pass
+  handle SIGILL nostop noprint pass
+
+  Key Point
+
+  CLion does not execute project-specific .gdbinit files by default for security reasons. The home directory configuration is required to enable auto-loading of project-level GDB initialization files.
+
+  Flags Explanation
+
+  - nostop: Don't stop on signal
+  - noprint: Don't print signal notification
+  - pass: Pass signal to program
+
 ## Connect to local server (DC version)
 
 Currently, patchs are required for the game image to rewrite the server address.
